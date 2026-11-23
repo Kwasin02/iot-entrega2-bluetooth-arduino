@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Roman Mateo Gomez Diaz",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "ledVerde", "top": -110, "left": 230, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "ledRojo", "top": -110, "left": 300, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -40, "left": 215, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": -40, "left": 285, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "uno:8", "r1:1", "green", [ "v-30", "h60" ] ],
+    [ "r1:2", "ledVerde:A", "green", [ "h0" ] ],
+    [ "ledVerde:C", "uno:GND.1", "black", [ "v20", "h-120" ] ],
+    [ "uno:7", "r2:1", "red", [ "v-20", "h120" ] ],
+    [ "r2:2", "ledRojo:A", "red", [ "h0" ] ],
+    [ "ledRojo:C", "uno:GND.1", "black", [ "v30", "h-190" ] ]
+  ],
+  "dependencies": {}
+}

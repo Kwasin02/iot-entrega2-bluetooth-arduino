@@ -1,0 +1,9 @@
+prueba,comando_enviado,respuesta_esperada,led_verde_esperado,led_rojo_esperado,respuesta_observada,led_verde_observado,led_rojo_observado,resultado,observaciones
+1,V,OK: LED verde ON,ON,OFF,OK: LED verde ON,ON,OFF,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+2,R,OK: LED rojo ON,ON,ON,OK: LED rojo ON,ON,ON,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+3,v,OK: LED verde OFF,OFF,ON,OK: LED verde OFF,OFF,ON,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+4,r,OK: LED rojo OFF,OFF,OFF,OK: LED rojo OFF,OFF,OFF,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+5,A,OK: ambos ON,ON,ON,OK: ambos ON,ON,ON,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+6,a,OK: ambos OFF,OFF,OFF,OK: ambos OFF,OFF,OFF,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+7,?,Verde=OFF Rojo=OFF validos=6 invalidos=0,OFF,OFF,Verde=OFF Rojo=OFF validos=6 invalidos=0,OFF,OFF,Coincide,Simulación en Wokwi (enlace emulado por monitor serie)
+8,x,ERROR: comando desconocido 'x',OFF,OFF,ERROR: comando desconocido 'x',OFF,OFF,Coincide,Se envió un 'A' extra antes de esta prueba para dejar ambos LED encendidos; el LED no cambió
